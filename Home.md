@@ -1,4 +1,4 @@
-# Students-Performance Dataset - Wiki
+# Students Performance Dataset - Wiki
 
 ## Descrição do Projeto de Análise de Dados
 
