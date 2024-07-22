@@ -44,7 +44,7 @@ Os dados foram obtidos da plataforma Kaggle, a partir do dataset Students Perfor
 * Observando a acurácia é possivel perceber que a proporção de previsões corretas feitas pelo modelo em relação ao total de previsões foi de quase 100%.
 * Ao inserir novos dados de novos alunos podemos concluir que o modelo será capaz de prever a classificação de alunos em grupos com 94% de acerto.
 
-**Futuras Direções**
+### Futuras Direções
 Para melhorar ainda mais este projeto, futuras análises podem incluir:
 
 * Outras métrica como precisão, Precisão, Recall, F1-Score, entre outras.
