@@ -39,7 +39,7 @@ Os dados foram obtidos da plataforma Kaggle, a partir do dataset Students Perfor
 * Implementação do modelo de classificação para prever GradeClass que é a variavel para classificar os estudantes.
 * Interpretação dos resultados e resposta à pergunta de pesquisa.
 
-**Resultados**
+### Resultados
 * O modelo de classificação atingiu uma acurácia de 94% no conjunto de teste.
 * Observando a acurácia é possivel perceber que a proporção de previsões corretas feitas pelo modelo em relação ao total de previsões foi de quase 100%.
 * Ao inserir novos dados de novos alunos podemos concluir que o modelo será capaz de prever a classificação de alunos em grupos com 94% de acerto.
