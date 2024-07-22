@@ -1,2 +1,0 @@
-## Linguagem de Programação
-As linguagens R e Python são muito utilizadas por cientistas de dados para análise de dados, modelagem e visualização. Porém, para a realização desse estudo foi utilizado a linguagem de programação R.
