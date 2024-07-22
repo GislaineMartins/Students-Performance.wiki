@@ -10,6 +10,10 @@ Este projeto foi desenvolvido com o objetivo de responder à pergunta: Qual ser�
 ### Pergunta de Pesquisa
 A pergunta que buscamos responder neste projeto é: Qual será a classificação de nota (GradeClass) de um aluno novo, dado seu perfil (por exemplo, idade, tempo de estudo semanal, faltas, etc.)?
 
+### Linguagem de Programação
+
+As linguagens R e Python são muito utilizadas por cientistas de dados para análise de dados, modelagem e visualização. Porém, para a realização desse estudo foi utilizado a linguagem de programação R.
+
 ### Metodologia
 **1) Coleta de Dados:**
 Os dados foram obtidos da plataforma Kaggle, a partir do dataset Students Performance Dataset. O dataset inclui contém informações abrangentes sobre 2.392 estudantes do ensino médio, detalhando seus dados demográficos, hábitos de estudo, envolvimento dos pais, atividades extracurriculares e desempenho acadêmico. Possui 2392 linhas, 17 colunas e algumas variaveis como: idade, Genero, etinia, eduação parental, habitos de estudo entro outros.
