@@ -101,6 +101,7 @@ summary(tabela)
 ```
 
 
+
 **3) Pré-processamento dos Dados:**
 * Limpeza dos dados, incluindo tratamento de valores ausentes e inconsistências.
 * Transformação de variáveis categóricas em variáveis numéricas (codificação).
