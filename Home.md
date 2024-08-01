@@ -144,7 +144,24 @@ tabela$StudyTimeWeekly <- as.numeric(tabela$StudyTimeWeekly) # Converte para num
 
 Observando o resultado é possível observar que os valores são extremamente grandes. Sendo assim, será necessário fazer uma normalização para ajustar os valores para um intervalo especifico. Neste caso será feito um Escalamento Logarítmico pois os dados seguem uma distribuição exponencial que pode ser útil para reduzir a dispersão.
 
-()CONTINUAR)
+**Aplicar escalamento logarítmico à coluna StudyTimeWeekly**<br>
+```bash
+tabela$StudyTimeWeekly_log_scaled <- log(tabela$StudyTimeWeekly)
+```
+
+**Visualizando o boxplot da variavel StudyTimeWeekly**<br>
+```bash
+ggplot(tabela, aes(y = StudyTimeWeekly_log_scaled)) +
+  geom_boxplot() +
+  labs(title = "Boxplot de StudyTimeWeekly", y = "StudyTimeWeekly") +
+  theme(plot.title = element_text(size = 20),  # Tamanho do título
+        axis.title.y = element_text(size = 15))  # Tamanho do rótulo do eixo y
+```
+
+(CONTINUAR)
+
+
+
 
 
 
