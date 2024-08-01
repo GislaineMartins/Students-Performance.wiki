@@ -120,21 +120,7 @@ str(tabela)
 É possível perceber que as variaveis: StudyTimeWeekly, GPA e GradeClass são do tipo caracter e as demais são do tipo inteiros
 
  2. Transformar as variáveis de caracteres para numéricas.<br>
-   1. Teste 1.1
-   2. Teste 1.2
-   3. Teste 1.3
-   4. Teste 1.4
-
-
-
-
-
-
-
-
-
-
-   2.1) StudyTimeWeekly
+  2.1) StudyTimeWeekly<br>
    Verificando valores únicos para entender melhor a natureza dos dados e identificar padrões de formatação ou possíveis erros nos dados. Utilizaremos a 
    função unique.
 
@@ -142,7 +128,7 @@ str(tabela)
 unique(tabela$StudyTimeWeekly)
 ```
 
-  **Limpeza dos dados
+  **Limpeza dos dados**<br>
   Remover pontos e transformar para numéricos.
 
 ```bash
