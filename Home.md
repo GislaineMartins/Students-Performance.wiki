@@ -15,10 +15,6 @@ A pergunta que buscamos responder neste projeto é: Qual será a classificação
 Passos para instalar o projeto:
 
 ```bash
-git clone https://github.com/seu-usuario/seu-projeto.git
-cd seu-projeto
-npm install
-
 install.packages("class")
 install.packages("corrplot")
 install.packages("caret")
