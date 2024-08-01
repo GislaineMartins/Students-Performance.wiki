@@ -109,7 +109,7 @@ Através do resumo estatístico é possível perceber que:
 - A média de faltas é muita alta. Pois, 75% dos alunos tiveram 22 faltas
 
 **3) Pré-processamento dos Dados:**
- 1. Teste
+ 1. Identificar as variáveis numéricas e categóricas na base de dados
    1. Teste 1.1
    2. Teste 1.2
 
