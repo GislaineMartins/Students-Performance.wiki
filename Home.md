@@ -158,6 +158,7 @@ ggplot(tabela, aes(y = StudyTimeWeekly_log_scaled)) +
         axis.title.y = element_text(size = 15))  # Tamanho do rótulo do eixo y
 ```
 
+2.2) GPA<br>
 (CONTINUAR)
 
 
