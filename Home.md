@@ -307,20 +307,15 @@ ggplot(data = melted_cor_matrix, aes(x = Var1, y = Var2, fill = value)) +
         axis.text.y = element_text(margin = margin(t = 0.6, r = 0, b = 0, l = 0))) +
   coord_fixed()
 ```
-
-
-
-
-
-
-
-(CONTINUAR)
-
+Como podemos observar no gráfico acima, podemos observar que a variavel Absences que representa o número de faltas é a variável mais correlacionada com o GPA em relação a outras variáveis.
 
 
 **4) Modelagem e Treinamento:**
-* Seleção do modelo de classificação adequado (Árvore de Decisão, K-Nearest Neighbours, Naïve Bayes e Support Vector Machine).
-* Divisão dos dados em conjuntos de treinamento e teste.
+
+Divisão dos dados em conjuntos de treinamento e teste.
+
+(CONTINUAR)
+* Seleção do modelo de classificação adequado (Árvore de Decisão, K-Nearest Neighbours, Naïve Bayes e Support Vector Machine). 
 * Treinamento do modelo utilizando o conjunto de treinamento.
 
 **5) Avaliação do Modelo:**
