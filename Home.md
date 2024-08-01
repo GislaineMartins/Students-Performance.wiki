@@ -42,7 +42,7 @@ Variaveis presentes no dataset:
 - Performance academica
   - GPA: media de pontuação em uma escala de 2,0 a 4,0, influenciada por hábitos de estudo, envolvimento dos pais e atividades extracurriculares.
 
-- Variável alvo: classe de notas
+- Variável alvo: classe de notas(GradeClass)
 - GradeClass: Classificação das notas dos alunos com base no GPA:
   - 0: 'A' (GPA >= 3,5)
   - 1: 'B' (3,0 <= GPA <3,5)
@@ -90,8 +90,6 @@ Carregando os dados do arquivo do excel
 ```bash
 tabela = read.table("Student_performance_data.csv", sep = ";", dec = ",", header = TRUE)
 ```
-
-
 
 **2) Pré-processamento dos Dados:**
 * Limpeza dos dados, incluindo tratamento de valores ausentes e inconsistências.
