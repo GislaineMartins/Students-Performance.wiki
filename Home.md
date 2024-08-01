@@ -288,8 +288,10 @@ correlation_matrix <- cor(nova_tabela)
 melted_correlation_matrix <- melt(correlation_matrix)
 ```
 
-
-
+# Transformar em formato de dados para visualização 
+```bash
+melted_cor_matrix <- melt(cor_matrix)
+```
 
 
 
