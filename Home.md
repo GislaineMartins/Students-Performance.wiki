@@ -406,15 +406,45 @@ accuracy_knn <- sum(diag(confusion_matrix_knn)) / sum(confusion_matrix_knn)
 print(confusion_matrix_knn)
 print(paste("Acurácia KNN:", accuracy_knn * 100))
 ```
+**4.3) Bayes  (Naïve Bayes)**<br>
 
+**Ajustar o modelo Naive Bayes**
+```bash
+model <- naiveBayes(GradeClass ~ ., data = dados_treino)
+```
 
+**Fazer previsões**
+```bash
+predictions_bayes <- predict(model, dados_teste)
+```
+**Avaliar o modelo**
+```bash
+confusion_matrix_bayes <- table(dados_teste$GradeClass, predictions_bayes)
+accuracy_bayes <- sum(diag(confusion_matrix_bayes)) / sum(confusion_matrix_bayes)
+print(confusion_matrix_bayes)
+print(paste("Acurácia Naïve Bayes:", accuracy_bayes * 100))
+```
 
+**4.4) SVM  (Support Vector Machine)**<br>
 
+**Treinamento do Modelo SVM**<br>
+```bash
+svm_model <- ksvm(GradeClass ~ ., data = dados_treino, kernel = "rbfdot")
+```
 
+**Predição com o Modelo Treinado**<br>
+```bash
+predictions_svm <- predict(svm_model, dados_teste, type = "response")
+```
 
-(CONTINUAR)
-* Seleção do modelo de classificação adequado (Árvore de Decisão, K-Nearest Neighbours, Naïve Bayes e Support Vector Machine). 
-* Treinamento do modelo utilizando o conjunto de treinamento.
+**Avaliação do Modelo**<br>
+
+```bash
+confusion_matrix_svm <- table(Predicted = predictions_svm, Actual = dados_teste$GradeClass)
+accuracy_svm <- sum(diag(confusion_matrix_svm)) / sum(confusion_matrix_svm)
+print(confusion_matrix_svm)
+print(paste("Acurácia modelo SVM:", accuracy_svm * 100))
+```
 
 **5) Avaliação do Modelo:**
 * Avaliação do desempenho do modelo utilizando a métrica de Acurácia.
