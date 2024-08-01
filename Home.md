@@ -121,6 +121,8 @@ str(tabela)
 É possível perceber que as variaveis: StudyTimeWeekly, GPA e GradeClass são do tipo caracter e as demais são do tipo inteiros
    1. Teste 1.1
    2. Teste 1.2
+   3. Teste 1.3
+   4. Teste 1.4
 
 
 
