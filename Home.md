@@ -363,24 +363,49 @@ train_target <- factor(dados_treino[, response_col_index])
 test_target <- factor(dados_teste[, response_col_index])
 ``` 
 
+**Criar o modelo**<br>
+```bash
+c50_model <- C5.0(train_features, train_target)
+``` 
 
- 
+**Fazer previsões nos dados de teste**<br>
+```bash
+predictions_c50 <- predict(c50_model, test_features)
+``` 
 
+**Avaliar o desempenho** <br>
+```bash
+confusion_matrix_c50 <- table(predictions_c50, test_target)
+print(confusion_matrix_c50)
 
+accuracy_c50 <- sum(diag(confusion_matrix_c50)) / sum(confusion_matrix_c50)
+print(paste("Acurácia arvore:", accuracy_c50 * 100))
+``` 
 
+**4.2) KNN (K-Nearest Neighbours)**<br>
 
+**Separar as características (features) e o alvo (target)**<br>
+```bash
+train_x <- dados_treino[, -response_col_index]  # Todas as colunas exceto GradeClass
+train_y <- dados_treino$GradeClass  # Apenas a coluna GradeClass
+test_x <- dados_teste[, -response_col_index]  # Todas as colunas exceto GradeClass
+test_y <- dados_teste$GradeClass  # Apenas a coluna GradeClass
+```
 
+**Ajustar o modelo KNN**<br>
+```bash
+k <- 5
+predict_knn <- knn(train = train_x, test = test_x, cl = train_y, k = k)
+```
 
+**Avaliar o modelo**<br>
 
-
-
-
-
-
-
-
-
-
+```bash
+confusion_matrix_knn <- table(Predicted = predict_knn, Actual = test_y)
+accuracy_knn <- sum(diag(confusion_matrix_knn)) / sum(confusion_matrix_knn)
+print(confusion_matrix_knn)
+print(paste("Acurácia KNN:", accuracy_knn * 100))
+```
 
 
 
