@@ -108,7 +108,7 @@ Através do resumo estatístico é possível perceber que:
 - A variável Absences possui muitos números aleatórios. Isso poderia ser resolvido com uma escala de notas. 
 - A média de faltas é muita alta. Pois, 75% dos alunos tiveram 22 faltas
 
-**3) Pré-processamento dos Dados:**
+**3) Pré-processamento dos Dados:**<br>
 Para entender melhor a distribuição dos dados. Alguns passos serão seguidos nessa etapa.
  1. Identificar as variáveis numéricas e categóricas na base de dados<br>
 
