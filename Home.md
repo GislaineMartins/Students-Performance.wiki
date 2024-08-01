@@ -248,6 +248,40 @@ nova_tabela <- nova_tabela %>%
   rename(GPA = GPA_log_scaled)
 ```
 
+**Renomeando variável GPA_log_scaled**<br>
+```bash
+nova_tabela <- nova_tabela %>%
+  rename(StudyTimeWeekly = StudyTimeWeekly_log_scaled)
+```
+
+Como não vamos precisar do ID dos estudantes, também será removido da base de dados
+**Removendo a coluna StudentID**<br>
+```bash
+nova_tabela <- nova_tabela %>%
+  select(-StudentID)
+```
+
+2.3) GradeClass<br>
+**Convertendo a coluna GradeClass para formato numérico**<br>
+```bash
+nova_tabela$GradeClass <- as.numeric(nova_tabela$GradeClass)
+```
+
+**Verificar quantos valores foram convertidos para NA**<br>
+```bash
+sum(is.na(nova_tabela$GradeClass))
+```
+
+**Verificar estatísticas descritivas**<br>
+```bash
+summary(nova_tabela$GradeClass)
+```
+
+2. Análise de Correlação.<br>
+
+
+
+
 
 (CONTINUAR)
 
