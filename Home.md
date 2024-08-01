@@ -10,9 +10,22 @@ Este projeto foi desenvolvido com o objetivo de responder à pergunta: Qual ser�
 ### Pergunta de Pesquisa
 A pergunta que buscamos responder neste projeto é: Qual será a classificação de nota (GradeClass) de um aluno novo, dado seu perfil (por exemplo, idade, tempo de estudo semanal, faltas, etc.)?
 
-### Linguagem de Programação
+### Instalação de bibliotecas
 
-As linguagens R e Python são muito utilizadas por cientistas de dados para análise de dados, modelagem e visualização. Porém, para a realização desse estudo foi utilizado a linguagem de programação R.
+- [Instalação](#instalação)
+- [Uso](#uso)
+- [Contribuição](#contribuição)
+- [Licença](#licença)
+
+
+install.packages("class")
+install.packages("corrplot")
+install.packages("caret")
+install.packages("C50")
+install.packages("e1071")
+install.packages("kernlab")
+install.packages("mlbench")
+
 
 ### Metodologia
 **1) Coleta de Dados:**
