@@ -117,6 +117,18 @@ str(tabela)
 ```
 
 ![Função str](https://github.com/GislaineMartins/Students-Performance/blob/master/img/img02.png)
+ 
+2) Transformador as variáveis de caracteres para numéricas.
+
+2.1) StudyTimeWeekly
+Verificando valores únicos para entender melhor a natureza dos dados e identificar padrões de formatação ou possíveis erros nos dados. Utilizaremos a função unique.
+
+```bash
+unique(tabela$StudyTimeWeekly)
+```
+
+
+
 
 É possível perceber que as variaveis: StudyTimeWeekly, GPA e GradeClass são do tipo caracter e as demais são do tipo inteiros
 
