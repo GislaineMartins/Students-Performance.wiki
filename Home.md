@@ -139,8 +139,12 @@ tabela$StudyTimeWeekly <- as.numeric(tabela$StudyTimeWeekly) # Converte para num
  **Verificar e validar os dados**<br>
   Verificar se a conversão foi bem sucedida
 ```bash
-  summary(tabela$StudyTimeWeekly)  # Resumo estatístico dos dados
+  summary(tabela$StudyTimeWeekly)  # Resumo estatístico da variavel
 ```
+
+Observando o resultado é possível observar que os valores são extremamente grandes. Sendo assim, será necessário fazer uma normalização para ajustar os valores para um intervalo especifico. Neste caso será feito um Escalamento Logarítmico pois os dados seguem uma distribuição exponencial que pode ser útil para reduzir a dispersão.
+
+()CONTINUAR)
 
 
 
