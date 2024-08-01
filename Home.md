@@ -136,7 +136,12 @@ tabela$StudyTimeWeekly <- gsub("\\.", "", tabela$StudyTimeWeekly) # Remove os po
 tabela$StudyTimeWeekly <- as.numeric(tabela$StudyTimeWeekly) # Converte para numérico
 ```
 
-(CONTINUAR)
+ **Verificar e validar os dados**<br>
+  Verificar se a conversão foi bem sucedida
+```bash
+  summary(tabela$StudyTimeWeekly)  # Resumo estatístico dos dados
+```
+
 
 
 
