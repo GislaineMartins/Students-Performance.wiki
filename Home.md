@@ -321,8 +321,12 @@ proporcao_treino <- 0.8
 ``` 
 **Criando uma partição estratificada**<br>
 
-
+```bash
 indice_treino <- createDataPartition(nova_tabela$GradeClass, p = proporcao_treino, list = FALSE)
+``` 
+
+
+
 
 
 
