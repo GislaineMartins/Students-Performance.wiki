@@ -230,6 +230,23 @@ tabela_filtrada <- tabela %>%
   filter(!is.infinite(GPA_log_scaled))
 ```
 
+**Removendo a coluna GPA**<br>
+```bash
+nova_tabela <- tabela_filtrada %>%
+  select(-GPA)
+```
+
+**Removendo a coluna StudyTimeWeekly**<br>
+```bash
+nova_tabela <- nova_tabela %>%
+  select(-StudyTimeWeekly)
+```
+
+**Renomeando variavel GPA_log_scaled**<br>
+```bash
+nova_tabela <- nova_tabela %>%
+  rename(GPA = GPA_log_scaled)
+```
 
 
 (CONTINUAR)
