@@ -111,6 +111,7 @@ Através do resumo estatístico é possível perceber que:
 **3) Pré-processamento dos Dados:**<br>
 Para entender melhor a distribuição dos dados. Alguns passos serão seguidos nessa etapa.
  1. Identificar as variáveis numéricas e categóricas na base de dados<br>
+ 2. Identificar as variáveis numéricas e categóricas na base de dados<br>
 
 ```bash
 str(tabela)
