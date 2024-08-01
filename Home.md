@@ -295,7 +295,7 @@ melted_cor_matrix <- melt(cor_matrix)
 
 ** Visualização de correlação entre as variáveis**<br> 
 
-
+```bash
 library(ggplot2) # utilização da biblioteca de visualização
 ggplot(data = melted_cor_matrix, aes(x = Var1, y = Var2, fill = value)) +
   geom_tile() +
@@ -306,6 +306,10 @@ ggplot(data = melted_cor_matrix, aes(x = Var1, y = Var2, fill = value)) +
   theme(axis.text.x = element_text(angle = 45, vjust = 1, hjust = 1, margin = margin(t = 0.6, r = 0, b = 0, l = 0)),
         axis.text.y = element_text(margin = margin(t = 0.6, r = 0, b = 0, l = 0))) +
   coord_fixed()
+```
+
+
+
 
 
 
