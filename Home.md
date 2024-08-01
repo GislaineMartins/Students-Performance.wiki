@@ -71,7 +71,7 @@ Utilização das bibliotecas:
 
 ```bash
 library(ggplot2) # visualização dos dados 
-library(dplyr) # Usado para as funções de filtro e tramento de dados
+library(dplyr) # Usado para as funções de filtro e tratamento de dados
 library(reshape2) # Converter a matriz de correlação em um data frame
 library(caret) # Usada para usar a função createDataPartition (partição dos dados)
 library(corrplot) # Visualizar as variaveis correlacionadas
