@@ -130,7 +130,7 @@ str(tabela)
 unique(tabela$StudyTimeWeekly)
 ```
 
-  Limpeza dos dados
+  Limpeza dos dados\n
   Remover pontos e transformar para numéricos.
 
 ```bash
