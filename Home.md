@@ -192,6 +192,21 @@ ggplot(tabela, aes(y = GPA_log_scaled)) +
 + options(repr.plot.width = 8, repr.plot.height = 6)
 ```
 
+**Verificar resumo dos valores de GPA**<br>
+
+```bash
+summary(tabela$GPA_log_scaled)
+```
+É possível perceber que a média apresentou valor -inf. Isso significa que a presença desses valores afetou o calculo da media.
+
+**Resolver o Problema com Valores -Inf**<br>
+ Identificar os índices onde os valores são -Inf
+
+```bash
+indices_inf <- which(is.infinite(tabela$GPA_log_scaled))
+```
+
+
 
 
 (CONTINUAR)
