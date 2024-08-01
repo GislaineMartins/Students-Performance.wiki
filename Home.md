@@ -92,11 +92,9 @@ tabela = read.table("Student_performance_data.csv", sep = ";", dec = ",", header
 ```
 
 **2) Análise Exploratória dos Dados (EDA):**
-* Visualização dos dados para identificar padrões, tendências e possíveis outliers.
-* Estatísticas descritivas para entender melhor a distribuição das variáveis.
+* Resumo estatisticos dos dados
 
 ```bash
-# Resumo estatisticos dos dados
 summary(tabela)
 ```
 ![Resumo dos dados](https://github.com/GislaineMartins/Students-Performance/blob/master/img/img01.png)
