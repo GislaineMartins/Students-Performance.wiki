@@ -159,7 +159,43 @@ ggplot(tabela, aes(y = StudyTimeWeekly_log_scaled)) +
 ```
 
 2.2) GPA<br>
+Verificando valores únicos 
+```bash
+unique(tabela$GPA)
+```
+
+  **Limpeza dos dados**<br>
+  Remover pontos e transformar para numéricos
+```bash
+tabela$GPA <- gsub("\\.", "", tabela$GPA) # Remove os pontos
+tabela$GPA <- as.numeric(tabela$GPA) # Converte para numérico
+```
+
+ **Verificar e validar os dados**<br>
+  Verificar se a conversão foi bem sucedida
+```bash
+  summary(tabela$GPA)  # Resumo estatístico da variavel
+```
+
+**Aplicar escalamento logarítmico à coluna GPA**<br>
+```bash
+tabela$GPA_log_scaled <- log(tabela$GPA)
+```
+
+**Visualizando o boxplot da variavel GPA**<br>
+```bash
+ggplot(tabela, aes(y = GPA_log_scaled)) +
+  geom_boxplot() +
+  labs(title = "Boxplot de GPA", y = "GPA") +
+  theme(plot.title = element_text(size = 20),  # Tamanho do título
+        axis.title.y = element_text(size = 15))  # Tamanho do rótulo do eixo y
++ options(repr.plot.width = 8, repr.plot.height = 6)
+```
+
+
+
 (CONTINUAR)
+
 
 
 
