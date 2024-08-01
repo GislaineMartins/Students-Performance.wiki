@@ -310,9 +310,11 @@ ggplot(data = melted_cor_matrix, aes(x = Var1, y = Var2, fill = value)) +
 Como podemos observar no gráfico acima, podemos observar que a variavel Absences que representa o número de faltas é a variável mais correlacionada com o GPA em relação a outras variáveis.
 
 
-**4) Modelagem e Treinamento:**
+**4) Modelagem e Treinamento:** 
 
-Divisão dos dados em conjuntos de treinamento e teste.
+Divisão dos dados em conjuntos de treinamento e teste.<br>
+
+
 
 (CONTINUAR)
 * Seleção do modelo de classificação adequado (Árvore de Decisão, K-Nearest Neighbours, Naïve Bayes e Support Vector Machine). 
