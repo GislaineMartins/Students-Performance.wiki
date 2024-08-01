@@ -95,6 +95,12 @@ tabela = read.table("Student_performance_data.csv", sep = ";", dec = ",", header
 * Visualização dos dados para identificar padrões, tendências e possíveis outliers.
 * Estatísticas descritivas para entender melhor a distribuição das variáveis.
 
+```bash
+# Resumo estatisticos dos dados
+summary(tabela)
+```
+
+
 **3) Pré-processamento dos Dados:**
 * Limpeza dos dados, incluindo tratamento de valores ausentes e inconsistências.
 * Transformação de variáveis categóricas em variáveis numéricas (codificação).
