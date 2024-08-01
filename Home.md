@@ -278,6 +278,17 @@ summary(nova_tabela$GradeClass)
 ```
 
 2. Análise de Correlação.<br>
+**Verificar as variáveis correlacionada**<br>
+```bash
+correlation_matrix <- cor(nova_tabela)
+```
+
+**Converter a matriz de correlação em um data frame**<br>
+```bash
+melted_correlation_matrix <- melt(correlation_matrix)
+```
+
+
 
 
 
