@@ -319,11 +319,65 @@ Divisão dos dados em conjuntos de treino e teste<br>
 set.seed(123)  # Definindo uma seed para reprodutibilidade
 proporcao_treino <- 0.8
 ``` 
-**Criando uma partição estratificada**<br>
+**Criando uma partição estratégica**<br>
 
 ```bash
 indice_treino <- createDataPartition(nova_tabela$GradeClass, p = proporcao_treino, list = FALSE)
 ``` 
+**Criando conjuntos de treinamento e teste**<br>
+
+```bash
+dados_treino <- nova_tabela[indice_treino, ]
+dados_teste <- nova_tabela[-indice_treino, ]
+``` 
+
+Nessa próxima etapa é importante utilizar mais de um modelo de classificação para fazer a comparação. Sendo assim, foi escolhido os seguintes modelos: Árvore de classificação, KNN (K-Nearest Neighbours), Bayes  (Naïve Bayes), SVM  (Support Vector Machine)
+
+**4.1) Classificação**<br>
+Separar as variáveis preditoras e a variável de resposta<br>
+
+**Identificar o índice da coluna de resposta**<br>
+```bash
+response_col_index <- which(colnames(nova_tabela) == "GradeClass")
+``` 
+
+**Separar as variáveis preditoras e a variável de resposta para os dados de treino**<br>
+
+```bash
+train_target <- dados_treino[, response_col_index] # Variável de resposta
+train_features <- dados_treino[, -response_col_index] # Variáveis preditoras
+``` 
+
+**Separar as variáveis preditoras e a variável de resposta para os dados de teste**<br>
+
+```bash
+test_target <- dados_teste[, response_col_index] # Variável de resposta
+test_features <- dados_teste[, -response_col_index] # Variáveis preditoras
+```
+No R, um fator é usado para representar variáveis categóricas. Sendo assim, é necessario garantir que a variável de resposta seja tratada como um fator.<br>
+
+**Convertendo a variável de resposta para fator**
+
+```bash
+train_target <- factor(dados_treino[, response_col_index])
+test_target <- factor(dados_teste[, response_col_index])
+``` 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
