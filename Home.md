@@ -293,7 +293,7 @@ melted_correlation_matrix <- melt(correlation_matrix)
 melted_cor_matrix <- melt(cor_matrix)
 ```
 
-** Visualização de correlação entre as variáveis**<br> 
+**Visualização de correlação entre as variáveis**<br> 
 
 ```bash
 library(ggplot2) # utilização da biblioteca de visualização
