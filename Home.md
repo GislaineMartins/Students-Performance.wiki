@@ -130,7 +130,16 @@ str(tabela)
 unique(tabela$StudyTimeWeekly)
 ```
 
+  Limpeza dos dados
+  Remover pontos e transformar para numéricos.
+
+```bash
+tabela$StudyTimeWeekly <- gsub("\\.", "", tabela$StudyTimeWeekly) # Remove os pontos
+tabela$StudyTimeWeekly <- as.numeric(tabela$StudyTimeWeekly) # Converte para numérico
+```
+
 (CONTINUAR)
+
 
 
 
