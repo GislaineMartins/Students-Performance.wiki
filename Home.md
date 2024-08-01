@@ -42,7 +42,12 @@ library(mlbench) # pacote para modelo  SVM
 
 ### Metodologia
 **1) Coleta de Dados:**
-Os dados foram obtidos da plataforma Kaggle, a partir do dataset Students Performance Dataset. O dataset inclui contém informações abrangentes sobre 2.392 estudantes do ensino médio, detalhando seus dados demográficos, hábitos de estudo, envolvimento dos pais, atividades extracurriculares e desempenho acadêmico. Possui 2392 linhas, 17 colunas e algumas variaveis como: idade, Genero, etinia, eduação parental, habitos de estudo entro outros.
+Carregando os dados do arquivo do excel
+
+```bash
+tabela = read.table("Student_performance_data.csv", sep = ";", dec = ",", header = TRUE)
+```
+
 
 **2) Pré-processamento dos Dados:**
 * Limpeza dos dados, incluindo tratamento de valores ausentes e inconsistências.
