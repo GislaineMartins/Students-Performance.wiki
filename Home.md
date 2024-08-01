@@ -7,48 +7,7 @@
 ### Introdução
 Este projeto foi desenvolvido com o objetivo de responder à pergunta: Qual será a classificação de nota (GradeClass) de um aluno novo, dado seu perfil (por exemplo, idade, tempo de estudo semanal, faltas, etc.)? Utilizando um modelo de classificação. Os dados foram retirados da plataforma **Kaggle**, um repositório popular de datasets para análise de dados e aprendizado de máquina.
 
-### Pergunta de Pesquisa
-A pergunta que buscamos responder neste projeto é: Qual será a classificação de nota (GradeClass) de um aluno novo, dado seu perfil (por exemplo, idade, tempo de estudo semanal, faltas, etc.)?
-
-### Instalação de bibliotecas
-
-Para fazer a instalação das bibliotecas foi necessário utilizar os seguintes comandos:
-
-```bash
-install.packages("class")
-install.packages("corrplot")
-install.packages("caret")
-install.packages("C50")
-install.packages("e1071")
-install.packages("kernlab")
-install.packages("mlbench")
-
-```
-Utilização das bibliotecas:
-
-```bash
-library(ggplot2) # visualização dos dados 
-library(dplyr) # Usado para as funções de filtro e tramento de dados
-library(reshape2) # Converter a matriz de correlação em um data frame
-library(caret) # Usada para usar a função createDataPartition (partição dos dados)
-library(corrplot) # Visualizar as variaveis correlacionadas
-library(C50) # pacote para arvore de binaria (classificação)
-library(class)# pacote para modelo KNN 
-library(e1071) # pacote para modelo  naiveBayes
-library(kernlab) # pacote para modelo  SVM
-library(mlbench) # pacote para modelo  SVM
-
-```
-
-### Metodologia
-**1) Coleta de Dados:**
-Carregando os dados do arquivo do excel
-
-```bash
-tabela = read.table("Student_performance_data.csv", sep = ";", dec = ",", header = TRUE)
-```
-
-Variáveis e seus significados 
+Variaveis presentes no dataset:  
 - StudentID(EstudantesID): Indentificador exclusivo para cada aluno (1001 a 3392)
 - Detalhes demograficos
   - Age/IDADE: A idade dos alunos variam de 15 a 18 anos
@@ -90,6 +49,49 @@ Variáveis e seus significados
   - 2: 'C' (2,5 <= GPA <3,0)
   - 3: 'D' (2,0 <= GPA <2,5)
   - 4: 'F' (GPA <2,0)
+
+### Pergunta de Pesquisa
+A pergunta que buscamos responder neste projeto é: Qual será a classificação de nota (GradeClass) de um aluno novo, dado seu perfil (por exemplo, idade, tempo de estudo semanal, faltas, etc.)?
+
+### Instalação de bibliotecas
+
+Para fazer a instalação das bibliotecas foi necessário utilizar os seguintes comandos:
+
+```bash
+install.packages("class")
+install.packages("corrplot")
+install.packages("caret")
+install.packages("C50")
+install.packages("e1071")
+install.packages("kernlab")
+install.packages("mlbench")
+
+```
+Utilização das bibliotecas:
+
+```bash
+library(ggplot2) # visualização dos dados 
+library(dplyr) # Usado para as funções de filtro e tramento de dados
+library(reshape2) # Converter a matriz de correlação em um data frame
+library(caret) # Usada para usar a função createDataPartition (partição dos dados)
+library(corrplot) # Visualizar as variaveis correlacionadas
+library(C50) # pacote para arvore de binaria (classificação)
+library(class)# pacote para modelo KNN 
+library(e1071) # pacote para modelo  naiveBayes
+library(kernlab) # pacote para modelo  SVM
+library(mlbench) # pacote para modelo  SVM
+
+```
+
+### Metodologia
+**1) Coleta de Dados:**
+Carregando os dados do arquivo do excel
+
+```bash
+tabela = read.table("Student_performance_data.csv", sep = ";", dec = ",", header = TRUE)
+```
+
+
 
 **2) Pré-processamento dos Dados:**
 * Limpeza dos dados, incluindo tratamento de valores ausentes e inconsistências.
