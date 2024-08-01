@@ -99,7 +99,7 @@ tabela = read.table("Student_performance_data.csv", sep = ";", dec = ",", header
 # Resumo estatisticos dos dados
 summary(tabela)
 ```
-
+![Resumo dos dados](https://github.com/GislaineMartins/Students-Performance/blob/master/img/img01.png)
 
 
 **3) Pré-processamento dos Dados:**
