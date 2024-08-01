@@ -116,8 +116,7 @@ Para entender melhor a distribuição dos dados. Alguns passos serão seguidos n
 str(tabela)
 ```
 
-
-
+![Função str](https://github.com/GislaineMartins/Students-Performance/blob/master/img/img02.png)
 
 **4) Modelagem e Treinamento:**
 * Seleção do modelo de classificação adequado (Árvore de Decisão, K-Nearest Neighbours, Naïve Bayes e Support Vector Machine).
