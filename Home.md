@@ -206,17 +206,33 @@ summary(tabela$GPA_log_scaled)
 indices_inf <- which(is.infinite(tabela$GPA_log_scaled))
 ```
 
+**Exibir os índices ou valores problemáticos**<br>
+
+```bash
+tabela$GPA_log_scaled[indices_inf]
+```
+**Filtrando os valores -Inf**<br>
+
+```bash
+tabela_inf <- tabela %>%
+  filter(is.infinite(GPA_log_scaled))
+```
+**Exibir o resultado**<br>
+```bash
+print(tabela_inf)
+```
+É possível perceber que somente 16 linhas contem o valor -Inf. Sendo assim, será necessário excluir esses valores.
+
+**Remover valores -Inf na coluna GPA_log_scaled**<br>
+
+```bash
+tabela_filtrada <- tabela %>%
+  filter(!is.infinite(GPA_log_scaled))
+```
 
 
 
 (CONTINUAR)
-
-
-
-
-
-
-
 
 
 
