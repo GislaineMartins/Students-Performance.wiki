@@ -111,15 +111,14 @@ Através do resumo estatístico é possível perceber que:
 **3) Pré-processamento dos Dados:**<br>
 Para entender melhor a distribuição dos dados. Alguns passos serão seguidos nessa etapa.
  1. Identificar as variáveis numéricas e categóricas na base de dados<br>
- 2. Identificar as variáveis numéricas e categóricas na base de dados<br>
-
 ```bash
 str(tabela)
 ```
-
 ![Função str](https://github.com/GislaineMartins/Students-Performance/blob/master/img/img02.png)
- 
+
 É possível perceber que as variaveis: StudyTimeWeekly, GPA e GradeClass são do tipo caracter e as demais são do tipo inteiros
+
+ 2. Transformador as variáveis de caracteres para numéricas.<br>
    1. Teste 1.1
    2. Teste 1.2
    3. Teste 1.3
@@ -132,7 +131,7 @@ str(tabela)
 
 
 
-2. Transformador as variáveis de caracteres para numéricas.
+
 
    2.1) StudyTimeWeekly
    Verificando valores únicos para entender melhor a natureza dos dados e identificar padrões de formatação ou possíveis erros nos dados. Utilizaremos a 
