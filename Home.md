@@ -118,6 +118,8 @@ str(tabela)
 
 ![Função str](https://github.com/GislaineMartins/Students-Performance/blob/master/img/img02.png)
  
+É possível perceber que as variaveis: StudyTimeWeekly, GPA e GradeClass são do tipo caracter e as demais são do tipo inteiros
+
 2) Transformador as variáveis de caracteres para numéricas.
 
 2.1) StudyTimeWeekly
@@ -127,10 +129,10 @@ Verificando valores únicos para entender melhor a natureza dos dados e identifi
 unique(tabela$StudyTimeWeekly)
 ```
 
+(CONTINUAR)
 
 
 
-É possível perceber que as variaveis: StudyTimeWeekly, GPA e GradeClass são do tipo caracter e as demais são do tipo inteiros
 
 **4) Modelagem e Treinamento:**
 * Seleção do modelo de classificação adequado (Árvore de Decisão, K-Nearest Neighbours, Naïve Bayes e Support Vector Machine).
