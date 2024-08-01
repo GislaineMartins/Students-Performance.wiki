@@ -122,8 +122,9 @@ str(tabela)
 
 2) Transformador as variáveis de caracteres para numéricas.
 
-2.1) StudyTimeWeekly
-Verificando valores únicos para entender melhor a natureza dos dados e identificar padrões de formatação ou possíveis erros nos dados. Utilizaremos a função unique.
+   2.1) StudyTimeWeekly
+   Verificando valores únicos para entender melhor a natureza dos dados e identificar padrões de formatação ou possíveis erros nos dados. Utilizaremos a 
+   função unique.
 
 ```bash
 unique(tabela$StudyTimeWeekly)
