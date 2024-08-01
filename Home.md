@@ -12,7 +12,7 @@ A pergunta que buscamos responder neste projeto é: Qual será a classificação
 
 ### Instalação de bibliotecas
 
-Passos para instalar o projeto:
+Para fazer a instalação das bibliotecas foi necessário utilizar os seguintes comandos:
 
 ```bash
 install.packages("class")
@@ -24,7 +24,21 @@ install.packages("kernlab")
 install.packages("mlbench")
 
 ```
+Utilização das bibliotecas:
 
+```bash
+library(ggplot2) # visualização dos dados 
+library(dplyr) # Usado para as funções de filtro e tramento de dados
+library(reshape2) # Converter a matriz de correlação em um data frame
+library(caret) # Usada para usar a função createDataPartition (partição dos dados)
+library(corrplot) # Visualizar as variaveis correlacionadas
+library(C50) # pacote para arvore de binaria (classificação)
+library(class)# pacote para modelo KNN 
+library(e1071) # pacote para modelo  naiveBayes
+library(kernlab) # pacote para modelo  SVM
+library(mlbench) # pacote para modelo  SVM
+
+```
 
 ### Metodologia
 **1) Coleta de Dados:**
