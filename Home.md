@@ -99,6 +99,15 @@ summary(tabela)
 ```
 ![Resumo dos dados](https://github.com/GislaineMartins/Students-Performance/blob/master/img/img01.png)
 
+Através do resumo estatístico é possível perceber que:
+
+- idade: apesar de os alunos estarem entre 15 e 18 anos a média é 16 
+- A média do nível de educação dos pais é 1.74. Isso significa que todos possui ensino médio. 
+- A mediana é 2 que significa que os pais possuem também alguma faculdade. É possível perceber também que mais de 75% possui alguma faculdade, pois o nível 2 esta concentrado no terceiro quartil.
+- As variáveis StudyTimeWeekly, GPA e  GradeClass possuem valores muito discrepantes. O que pode ser necessário uma normalização das variáveis 
+- A variável Absences possui muitos números aleatórios. Isso poderia ser resolvido com uma escala de notas. 
+- A média de faltas é muita alta. Pois, 75% dos alunos tiveram 22 faltas
+
 
 **3) Pré-processamento dos Dados:**
 * Limpeza dos dados, incluindo tratamento de valores ausentes e inconsistências.
