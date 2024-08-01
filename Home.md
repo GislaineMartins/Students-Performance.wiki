@@ -311,8 +311,21 @@ Como podemos observar no gráfico acima, podemos observar que a variavel Absence
 
 
 **4) Modelagem e Treinamento:** 
+Divisão dos dados em conjuntos de treino e teste<br>
 
-Divisão dos dados em conjuntos de treinamento e teste.<br>
+**Definindo a proporção de divisão**<br>
+
+```bash
+set.seed(123)  # Definindo uma seed para reprodutibilidade
+proporcao_treino <- 0.8
+``` 
+**Criando uma partição estratificada**<br>
+
+
+indice_treino <- createDataPartition(nova_tabela$GradeClass, p = proporcao_treino, list = FALSE)
+
+
+
 
 
 
