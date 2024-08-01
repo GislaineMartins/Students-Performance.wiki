@@ -91,14 +91,14 @@ Carregando os dados do arquivo do excel
 tabela = read.table("Student_performance_data.csv", sep = ";", dec = ",", header = TRUE)
 ```
 
-**2) Pré-processamento dos Dados:**
+**2) Análise Exploratória dos Dados (EDA):**
+* Visualização dos dados para identificar padrões, tendências e possíveis outliers.
+* Estatísticas descritivas para entender melhor a distribuição das variáveis.
+
+**3) Pré-processamento dos Dados:**
 * Limpeza dos dados, incluindo tratamento de valores ausentes e inconsistências.
 * Transformação de variáveis categóricas em variáveis numéricas (codificação).
 * Normalização/Padronização dos dados para otimizar o desempenho do modelo de classificação.
-
-**3) Análise Exploratória dos Dados (EDA):**
-* Visualização dos dados para identificar padrões, tendências e possíveis outliers.
-* Estatísticas descritivas para entender melhor a distribuição das variáveis.
 
 **4) Modelagem e Treinamento:**
 * Seleção do modelo de classificação adequado (Árvore de Decisão, K-Nearest Neighbours, Naïve Bayes e Support Vector Machine).
