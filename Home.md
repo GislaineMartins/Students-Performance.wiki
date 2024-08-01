@@ -254,7 +254,7 @@ nova_tabela <- nova_tabela %>%
   rename(StudyTimeWeekly = StudyTimeWeekly_log_scaled)
 ```
 
-Como não vamos precisar do ID dos estudantes, também será removido da base de dados
+Como não vamos precisar do ID dos estudantes, também será removido da base de dados<br>
 **Removendo a coluna StudentID**<br>
 ```bash
 nova_tabela <- nova_tabela %>%
