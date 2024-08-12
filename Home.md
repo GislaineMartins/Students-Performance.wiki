@@ -99,6 +99,9 @@ summary(tabela)
 ```
 ![Resumo dos dados](https://github.com/GislaineMartins/Students-Performance/blob/master/img/img01.png)
 
+* Visualização dos dados
+![Visualização dados](https://github.com/GislaineMartins/Students-Performance/blob/master/img/histograma_variaveis.png)
+
 Através do resumo estatístico é possível perceber que:
 
 - idade: apesar de os alunos estarem entre 15 e 18 anos a média é 16 
