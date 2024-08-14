@@ -315,7 +315,7 @@ ggplot(data = melted_cor_matrix, aes(x = Var1, y = Var2, fill = value)) +
 ![StudyTimeWeekly-boxplot ](
 https://github.com/GislaineMartins/Students-Performance/blob/master/img/Matriz_Correlacao.png)
 
-Como podemos observar no gráfico acima, podemos observar que a variavel é a variável mais correlacionada com o GPA em relação a outras variáveis.
+Como podemos observar no gráfico acima, podemos observar que a variavel GradeClass é a mais correlacionada com o GPA em relação a outras variáveis.
 
 
 **4) Modelagem e Treinamento:** 
