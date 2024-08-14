@@ -371,7 +371,7 @@ train_target <- factor(dados_treino[, response_col_index])
 test_target <- factor(dados_teste[, response_col_index])
 ``` 
 
-**Criar o modelo**<br>
+**Criar o modelo de Árvore de classificação**<br>
 ```bash
 c50_model <- C5.0(train_features, train_target)
 ``` 
