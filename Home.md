@@ -406,6 +406,7 @@ ggplot(confusion_df_matrix_c50, aes(x = Actual, y = Predicted, fill = Count)) +
 accuracy_c50 <- sum(diag(confusion_matrix_c50)) / sum(confusion_matrix_c50)
 print(paste("Acurácia arvore:", accuracy_c50 * 100))
 ``` 
+![Acuracia Arvore](https://github.com/GislaineMartins/Students-Performance/blob/master/img/acuracia_arvore.png)
 
 **4.2) KNN (K-Nearest Neighbours)**<br>
 
