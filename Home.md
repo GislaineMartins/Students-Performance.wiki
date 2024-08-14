@@ -383,9 +383,26 @@ predictions_c50 <- predict(c50_model, test_features)
 
 **Avaliar o desempenho** <br>
 ```bash
+# Avaliar o desempenho
 confusion_matrix_c50 <- table(predictions_c50, test_target)
-print(confusion_matrix_c50)
 
+# Convertendo a matriz de confusão para um data frame no formato long
+confusion_df_matrix_c50 <- as.data.frame(as.table(confusion_matrix_c50))
+
+# Renomeando as colunas
+colnames(confusion_df_matrix_c50) <- c("Predicted", "Actual", "Count")
+
+# Visualização matriz confusão 
+ggplot(confusion_df_matrix_c50, aes(x = Actual, y = Predicted, fill = Count)) +
+  geom_tile() +
+  scale_fill_gradient(low = "white", high = "blue") +
+  geom_text(aes(label = Count), color = "black") +
+  labs(title = "Matriz confusão Arvore binaria", x = "Actual", y = "Predicted") +
+  theme_minimal()
+```
+imagem matriz confusão
+
+```bash
 accuracy_c50 <- sum(diag(confusion_matrix_c50)) / sum(confusion_matrix_c50)
 print(paste("Acurácia arvore:", accuracy_c50 * 100))
 ``` 
