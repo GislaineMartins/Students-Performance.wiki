@@ -318,7 +318,7 @@ https://github.com/GislaineMartins/Students-Performance/blob/master/img/Matriz_C
 Como podemos observar no gráfico acima, podemos observar que a variavel GradeClass é a mais correlacionada com o GPA em relação a outras variáveis.
 
 
-**4) Modelagem e Treinamento:** 
+**4) Modelagem e Treinamento:**<br>
 Divisão dos dados em conjuntos de treino e teste<br>
 
 **Definindo a proporção de divisão**<br>
