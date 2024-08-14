@@ -159,6 +159,7 @@ ggplot(tabela, aes(y = StudyTimeWeekly_log_scaled)) +
   labs(title = "StudyTimeWeekly", y = "") +
   theme(plot.title = element_text(hjust = 0.5))  
 ```
+![StudyTimeWeekly-boxplot ](https://github.com/GislaineMartins/Students-Performance/blob/master/img/Visualizando_boxplot.png)
 
 2.2) GPA<br>
 Verificando valores únicos 
