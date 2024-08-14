@@ -192,6 +192,7 @@ ggplot(tabela, aes(y = GPA_log_scaled)) +
   labs(title = "GPA", y = "") +
   theme(plot.title = element_text(hjust = 0.5)) 
 ```
+![StudyTimeWeekly-boxplot ](https://github.com/GislaineMartins/Students-Performance/blob/master/img/StudyTimeWeekly_boxplot.png)
 
 **Verificar resumo dos valores de GPA**<br>
 
