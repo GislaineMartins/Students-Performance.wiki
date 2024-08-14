@@ -189,10 +189,8 @@ tabela$GPA_log_scaled <- log(tabela$GPA)
 ```bash
 ggplot(tabela, aes(y = GPA_log_scaled)) +
   geom_boxplot() +
-  labs(title = "Boxplot de GPA", y = "GPA") +
-  theme(plot.title = element_text(size = 20),  # Tamanho do título
-        axis.title.y = element_text(size = 15))  # Tamanho do rótulo do eixo y
-+ options(repr.plot.width = 8, repr.plot.height = 6)
+  labs(title = "GPA", y = "") +
+  theme(plot.title = element_text(hjust = 0.5)) 
 ```
 
 **Verificar resumo dos valores de GPA**<br>
