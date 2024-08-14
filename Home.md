@@ -223,6 +223,8 @@ tabela_inf <- tabela %>%
 ```bash
 print(tabela_inf)
 ```
+![numero inf ](https://github.com/GislaineMartins/Students-Performance/blob/master/img/numeros_inf.png)
+
 É possível perceber que somente 16 linhas contem o valor -Inf. Sendo assim, será necessário excluir esses valores.
 
 **Remover valores -Inf na coluna GPA_log_scaled**<br>
