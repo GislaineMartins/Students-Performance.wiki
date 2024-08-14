@@ -156,9 +156,8 @@ tabela$StudyTimeWeekly_log_scaled <- log(tabela$StudyTimeWeekly)
 ```bash
 ggplot(tabela, aes(y = StudyTimeWeekly_log_scaled)) +
   geom_boxplot() +
-  labs(title = "Boxplot de StudyTimeWeekly", y = "StudyTimeWeekly") +
-  theme(plot.title = element_text(size = 20),  # Tamanho do título
-        axis.title.y = element_text(size = 15))  # Tamanho do rótulo do eixo y
+  labs(title = "StudyTimeWeekly", y = "") +
+  theme(plot.title = element_text(hjust = 0.5))  # Tamanho do rótulo do eixo y 
 ```
 
 2.2) GPA<br>
