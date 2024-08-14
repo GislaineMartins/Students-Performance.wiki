@@ -280,6 +280,7 @@ sum(is.na(nova_tabela$GradeClass))
 ```bash
 summary(nova_tabela$GradeClass)
 ```
+![summary grade_class ](https://github.com/GislaineMartins/Students-Performance/blob/master/img/sumary_GradeClass.png)
 
 2. Análise de Correlação.<br>
 **Verificar as variáveis correlacionada**<br>
