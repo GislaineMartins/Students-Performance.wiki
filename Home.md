@@ -252,7 +252,7 @@ nova_tabela <- nova_tabela %>%
   rename(GPA = GPA_log_scaled)
 ```
 
-**Renomeando variável GPA_log_scaled**<br>
+**Renomeando variável StudyTimeWeekly**<br>
 ```bash
 nova_tabela <- nova_tabela %>%
   rename(StudyTimeWeekly = StudyTimeWeekly_log_scaled)
