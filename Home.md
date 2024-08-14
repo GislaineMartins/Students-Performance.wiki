@@ -400,7 +400,7 @@ ggplot(confusion_df_matrix_c50, aes(x = Actual, y = Predicted, fill = Count)) +
   labs(title = "Matriz confusão Arvore binaria", x = "Actual", y = "Predicted") +
   theme_minimal()
 ```
-imagem matriz confusão
+![Matriz confusao Arvore](https://github.com/GislaineMartins/Students-Performance/blob/master/img/Matriz_confusao_Arvore_binaria.png)
 
 ```bash
 accuracy_c50 <- sum(diag(confusion_matrix_c50)) / sum(confusion_matrix_c50)
