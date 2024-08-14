@@ -312,6 +312,9 @@ ggplot(data = melted_cor_matrix, aes(x = Var1, y = Var2, fill = value)) +
         axis.text.y = element_text(margin = margin(t = 0.6, r = 0, b = 0, l = 0))) +
   coord_fixed()
 ```
+![StudyTimeWeekly-boxplot ](
+https://github.com/GislaineMartins/Students-Performance/blob/master/img/Matriz_Correlacao.png)
+
 Como podemos observar no gráfico acima, podemos observar que a variavel Absences que representa o número de faltas é a variável mais correlacionada com o GPA em relação a outras variáveis.
 
 
