@@ -496,7 +496,8 @@ print(paste("Acurácia bayes:", accuracy_bayes * 100))
 ![Acuracia bayes](https://github.com/GislaineMartins/Students-Performance/blob/master/img/acuracia_bayes.png)
 
 
-**5) Avaliação do Modelo:**
+**5) Avaliação do Modelo:**<br>
+
 ![Grafico de comparacao](https://github.com/GislaineMartins/Students-Performance/blob/master/img/Comparacao_modelos.png)
 
 É possível perceber, segundo o gráfico, que o modelo de Árvore Binária apresentou a melhor acurácia, com um desempenho significativamente superior aos modelos k-NN e Bayes. Enquanto a Árvore Binária atingiu uma acurácia de aproximadamente 91,79%, os modelos k-NN e Bayes tiveram acurácias consideravelmente menores, em torno de 65,47% e 64,84%, respectivamente. Isso indica que, para este conjunto de dados, a Árvore Binária é a abordagem mais eficaz para a tarefa de classificação
