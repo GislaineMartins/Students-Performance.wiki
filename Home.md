@@ -495,26 +495,6 @@ print(paste("Acurácia bayes:", accuracy_bayes * 100))
 ```
 ![Acuracia bayes](https://github.com/GislaineMartins/Students-Performance/blob/master/img/acuracia_bayes.png)
 
-**4.4) SVM  (Support Vector Machine)**<br>
-
-**Treinamento do Modelo SVM**<br>
-```bash
-svm_model <- ksvm(GradeClass ~ ., data = dados_treino, kernel = "rbfdot")
-```
-
-**Predição com o Modelo Treinado**<br>
-```bash
-predictions_svm <- predict(svm_model, dados_teste, type = "response")
-```
-
-**Avaliação do Modelo**<br>
-
-```bash
-confusion_matrix_svm <- table(Predicted = predictions_svm, Actual = dados_teste$GradeClass)
-accuracy_svm <- sum(diag(confusion_matrix_svm)) / sum(confusion_matrix_svm)
-print(confusion_matrix_svm)
-print(paste("Acurácia modelo SVM:", accuracy_svm * 100))
-```
 
 **5) Avaliação do Modelo:**
 * Avaliação do desempenho do modelo utilizando a métrica de Acurácia.
