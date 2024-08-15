@@ -467,11 +467,24 @@ predictions_bayes <- predict(model, dados_teste)
 ```
 **Avaliar o modelo**
 ```bash
+# Avaliar o modelo
 confusion_matrix_bayes <- table(dados_teste$GradeClass, predictions_bayes)
-accuracy_bayes <- sum(diag(confusion_matrix_bayes)) / sum(confusion_matrix_bayes)
-print(confusion_matrix_bayes)
-print(paste("Acurácia Naïve Bayes:", accuracy_bayes * 100))
+
+# Convertendo a matriz de confusão para um data frame no formato long
+confusion_df_matrix_bayes <- as.data.frame(as.table(confusion_matrix_bayes))
+
+# Renomeando as colunas
+colnames(confusion_df_matrix_bayes) <- c("Predicted", "Actual", "Count")
+
+# Visualização matriz confusão 
+ggplot(confusion_df_matrix_bayes, aes(x = Actual, y = Predicted, fill = Count)) +
+  geom_tile() +
+  scale_fill_gradient(low = "white", high = "blue") +
+  geom_text(aes(label = Count), color = "black") +
+  labs(title = "Matriz confusão Bayes", x = "Actual", y = "Predicted") +
+  theme_minimal()
 ```
+
 
 **4.4) SVM  (Support Vector Machine)**<br>
 
