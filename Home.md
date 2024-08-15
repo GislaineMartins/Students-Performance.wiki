@@ -427,10 +427,22 @@ predict_knn <- knn(train = train_x, test = test_x, cl = train_y, k = k)
 **Avaliar o modelo**<br>
 
 ```bash
+# Avaliar o modelo
 confusion_matrix_knn <- table(Predicted = predict_knn, Actual = test_y)
-accuracy_knn <- sum(diag(confusion_matrix_knn)) / sum(confusion_matrix_knn)
-print(confusion_matrix_knn)
-print(paste("Acurácia KNN:", accuracy_knn * 100))
+
+# Convertendo a matriz de confusão para um data frame no formato long
+confusion_df_matrix_knn <- as.data.frame(as.table(confusion_matrix_knn))
+
+# Renomeando as colunas
+colnames(confusion_df_matrix_knn) <- c("Predicted", "Actual", "Count")
+
+# Visualização matriz confusão 
+ggplot(confusion_df_matrix_knn, aes(x = Actual, y = Predicted, fill = Count)) +
+  geom_tile() +
+  scale_fill_gradient(low = "white", high = "blue") +
+  geom_text(aes(label = Count), color = "black") +
+  labs(title = "Matriz confusão KNN", x = "Actual", y = "Predicted") +
+  theme_minimal()
 ```
 **4.3) Bayes  (Naïve Bayes)**<br>
 
