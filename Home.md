@@ -499,10 +499,6 @@ print(paste("Acurácia bayes:", accuracy_bayes * 100))
 **5) Avaliação do Modelo:**
 * Avaliação do desempenho do modelo utilizando a métrica de Acurácia.
 
-**6) Implementação e Resultados:**
-* Implementação do modelo de classificação para prever GradeClass que é a variavel para classificar os estudantes.
-* Interpretação dos resultados e resposta à pergunta de pesquisa.
-
 ### Resultados
 * O modelo de classificação atingiu uma acurácia de 94% no conjunto de teste.
 * Observando a acurácia é possivel perceber que a proporção de previsões corretas feitas pelo modelo em relação ao total de previsões foi de quase 100%.
