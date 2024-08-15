@@ -381,7 +381,7 @@ c50_model <- C5.0(train_features, train_target)
 predictions_c50 <- predict(c50_model, test_features)
 ``` 
 
-**Avaliar o desempenho** <br>
+**Avaliar o modelo Árvore binária** <br>
 ```bash
 # Avaliar o desempenho
 confusion_matrix_c50 <- table(predictions_c50, test_target)
