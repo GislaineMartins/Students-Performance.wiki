@@ -445,6 +445,15 @@ ggplot(confusion_df_matrix_knn, aes(x = Actual, y = Predicted, fill = Count)) +
   theme_minimal()
 ```
 ![Matriz confusao knn](https://github.com/GislaineMartins/Students-Performance/blob/master/img/Matriz_Confusao_KNN.png)
+
+```bash
+
+# Acuracia modelo KNN
+accuracy_knn <- sum(diag(confusion_matrix_knn)) / sum(confusion_matrix_knn)
+print(paste("Acurácia:", accuracy_knn * 100))
+```
+![Acuracia knn](https://github.com/GislaineMartins/Students-Performance/blob/master/img/acuracia_knn.png)
+
 **4.3) Bayes  (Naïve Bayes)**<br>
 
 **Ajustar o modelo Naive Bayes**
