@@ -493,8 +493,7 @@ ggplot(confusion_df_matrix_bayes, aes(x = Actual, y = Predicted, fill = Count)) 
 accuracy_bayes <- sum(diag(confusion_matrix_bayes)) / sum(confusion_matrix_bayes)
 print(paste("Acurácia bayes:", accuracy_bayes * 100))
 ```
-
-
+![Acuracia bayes](https://github.com/GislaineMartins/Students-Performance/blob/master/img/acuracia_bayes.png)
 
 **4.4) SVM  (Support Vector Machine)**<br>
 
