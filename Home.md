@@ -85,7 +85,7 @@ library(mlbench) # pacote para modelo  SVM
 
 ### Metodologia
 **1) Coleta de Dados:**
-Carregando os dados do arquivo do excel, utilizando a função summary.
+Carregando os dados do arquivo do excel.
 
 ```bash
 tabela = read.table("Student_performance_data.csv", sep = ";", dec = ",", header = TRUE)
